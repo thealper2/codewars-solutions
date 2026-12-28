@@ -1,0 +1,1 @@
+oddity=f=lambda n:n and n%2+f(n//10)
