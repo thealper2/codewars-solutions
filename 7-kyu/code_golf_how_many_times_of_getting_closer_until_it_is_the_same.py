@@ -1,0 +1,1 @@
+f=lambda a,b:(b-a).bit_length()
