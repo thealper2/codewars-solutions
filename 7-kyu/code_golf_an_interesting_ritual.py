@@ -1,0 +1,1 @@
+ritual=lambda n:n<2
