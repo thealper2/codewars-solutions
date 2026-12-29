@@ -1,0 +1,1 @@
+triangle=lambda*s:2*max(s)<sum(s)
