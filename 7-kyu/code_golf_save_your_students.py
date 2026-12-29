@@ -1,0 +1,1 @@
+curve=lambda n:int(10*n**.5)
